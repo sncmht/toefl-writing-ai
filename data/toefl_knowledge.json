@@ -1,0 +1,30 @@
+[
+    {
+        "task_type": "2026 Writing Section (Sentence, Email & Academic Discussion)",
+        "prompt_text": "Total 23 minutes, 12 questions. Tasks include building correct sentences, writing a short email, and joining an academic discussion with a short opinion.",
+        "sample_essay": "(Format Rules): Assessed on a 1.0 to 6.0 scale. Requires grammatical accuracy, coherence in email writing, and the ability to formulate a clear, relevant opinion in an academic setting.",
+        "score": 6.0,
+        "feedback": "To achieve a high score in the 2026 Writing format, responses must construct syntactically flawless sentences, adopt the correct tone for everyday emails, and present a concise, well-supported argument in the discussion task."
+    },
+    {
+        "task_type": "2026 Speaking Section (Listen, Repeat & Interview)",
+        "prompt_text": "Total ~8 minutes. Tasks include listening and repeating short phrases, and answering interview-style questions mimicking interactions with a new classmate or teacher.",
+        "sample_essay": "(Format Rules): Assessed on a 1.0 to 6.0 scale. Requires clear pronunciation, natural pacing, and direct answers.",
+        "score": 6.0,
+        "feedback": "A top-tier 2026 Speaking performance avoids long silent pauses, addresses the interview questions directly, and uses relevant supporting information while maintaining conversational fluency."
+    },
+    {
+        "task_type": "2026 Adaptive Reading Section",
+        "prompt_text": "Total ~18 to 27 minutes. Adaptive difficulty. Tasks involve filling in missing words, reading everyday materials like emails or short articles, and completing one academic passage.",
+        "sample_essay": "(Format Rules): Assessed on a 1.0 to 6.0 scale. The difficulty of upcoming questions adapts based on previous answers.",
+        "score": 6.0,
+        "feedback": "Success in the new adaptive Reading section requires strong inference skills, grasping vocabulary in context, and efficiently identifying main ideas across both everyday and academic texts."
+    },
+    {
+        "task_type": "2026 Adaptive Listening Section",
+        "prompt_text": "Total ~18 to 27 minutes. Adaptive difficulty. Audio materials include short conversations, campus announcements, and academic talks.",
+        "sample_essay": "(Format Rules): Assessed on a 1.0 to 6.0 scale. The test continuously adjusts to the test taker's listening proficiency.",
+        "score": 6.0,
+        "feedback": "High scorers accurately track changes in opinion, understand the speaker's core purpose, and recognize critical relationships between ideas without relying on visual text."
+    }
+]
