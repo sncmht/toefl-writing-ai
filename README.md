@@ -2,19 +2,19 @@
 
 An AI-powered hybrid evaluation system designed for the updated January 2026 TOEFL iBT format. This project combines a locally fine-tuned DeBERTa-v3 model for mathematically accurate scoring with a Groq-integrated Large Language Model (LLM) for detailed, pedagogical feedback.
 
-## 🚀 Key Features
+## Key Features
 - **Hybrid AI Architecture:** DeBERTa-v3 acts as the strict scorer (evaluating grammar, cohesion, and syntax), while the Groq LLM acts as the tutor explaining the score based on standard rubrics.
 - **2026 Format Ready:** Fully supports the new adaptive scoring system and the updated task types (Sentence building, Short email, Academic Discussion).
 - **RAG Engine:** Uses ChromaDB and HuggingFace Embeddings to strictly ground LLM feedback in official ETS rubrics and prevent score hallucination.
 - **Local Memory:** Persistent chat history and session management stored via local JSON architecture.
 - **Dynamic Routing:** Automatically routes complex essays to the Deep Learning scorer and short conversational queries directly to the LLM.
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Deep Learning & ML:** PyTorch, Transformers (HuggingFace), LightGBM, Scikit-learn
 - **LLM & RAG:** LangChain, ChromaDB, Groq API (openai/gpt-oss-120b)
 - **Frontend:** Streamlit
 
-## ⚙️ Setup and Installation
+## Setup and Installation
 
 1. **Clone the repository:**
    ```bash
@@ -39,7 +39,7 @@ An AI-powered hybrid evaluation system designed for the updated January 2026 TOE
    python src/rag_engine.py
    ```
 
-## 🖥️ Usage
+##  Usage
 
 Launch the Streamlit user interface:
    ```bash
